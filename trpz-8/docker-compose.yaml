@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  radio-visitor:
+    container_name: radio-visitor
+    build: .
+    ports:
+      - "8080:8080"
